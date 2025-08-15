@@ -39,16 +39,16 @@ Note
 Mac
 xcode-select（已默认安装）
 ## 编译/调试
-`git clone https://github.com/qiwentaidi/Slack.git && cd Slack
+``git clone https://github.com/qiwentaidi/Slack.git && cd Slack
 
 wails dev # 调试模式运行
 
 wails build # 编译应用 文件存在于build/bin路径下
 
-wails build -debug -devtools # 编译可开启调试模式应用`
-Mac build dmg/br
-`# 需要先编译完Slack.app
+wails build -debug -devtools # 编译可开启调试模式应用``
+Mac build dmg
+``# 需要先编译完Slack.app
 
 brew install create-dmg
 
-create-dmg --volname "Slack" --window-pos 200 120 --window-size 800 400 --icon-size 100  --icon "Slack.app" 200 190 --app-drop-link 600 185 --hide-extension "Slack.app" --volicon build/bin/Slack.app/Contents/Resources/iconfile.icns  "Slack.dmg" build/bin/Slack.app`
+create-dmg --volname "Slack" --window-pos 200 120 --window-size 800 400 --icon-size 100  --icon "Slack.app" 200 190 --app-drop-link 600 185 --hide-extension "Slack.app" --volicon build/bin/Slack.app/Contents/Resources/iconfile.icns  "Slack.dmg" build/bin/Slack.app``
